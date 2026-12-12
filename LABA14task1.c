@@ -48,7 +48,6 @@ int main() {
 }
 
 double* full_elements(double* ptr_array, int n) {
-    /* Пример заполнения: здесь можно подставить формулу от i (или ввод с клавиатуры) */
     for (int i = 0; i < n; i++) {
         double x = (double)i;
         ptr_array[i] = pow(x, 3) - 4.0 * pow(x, 2) + 2.0;
@@ -64,7 +63,6 @@ int put_elements(double* ptr_array, int n) {
 }
 
 double* calc_elements(double* ptr_array, int n) {
-    /* Пример обработки: меняем элементы на месте по условию варианта */
     for (int i = 0; i < n; i++) {
         if (ptr_array[i] < 0.0) {
             ptr_array[i] = fabs(ptr_array[i]);
