@@ -68,8 +68,6 @@ int put_elements(double* ptr_array, int n) {
     return n;
 }
 
-/* Поиск минимального элемента строго внутри интервала (a, b): a < val < b.
-   Если нужны включительные границы, замени '>' и '<' на '>=' и '<='. */
 double min_in_range(const double* ptr_array, int n, double a, double b, int* found) {
     double min_val = 0.0;
     *found = 0;
